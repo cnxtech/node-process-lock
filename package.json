@@ -16,6 +16,6 @@
   "author": "",
   "dependencies": {
     "redis": "2.0.1",
-    "uuid": "3.1.0"
+    "uuid": "14.0.0"
   }
 }
